@@ -21,4 +21,4 @@
 | erp_leave_create_request | ✓ | ✓ | ✓ | ✓ |  |
 | erp_leave_manage | ✓ | ✓ | x | x |  |
 |  |  |  |  |  |  |
-| manage_hr_settings | ✓ | x | x | x |  |
+| erp_manage_hr_settings | ✓ | x | x | x |  |
