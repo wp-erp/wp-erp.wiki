@@ -10,7 +10,7 @@ add_filter( 'erp_crm_life_stages', function ( $life_stages ) {
 });
 ```
 
-### Alternate Plugin Method
+### [Add New Life Stage Plugin](#add-new-life-stage-plugin)
 
 ```php
 <?php
