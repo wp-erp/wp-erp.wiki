@@ -36,6 +36,24 @@ add_filter( 'erp_crm_life_stages', 'customize_wperp_crm_life_stages' );
 
 We have confirmed that we can indeed edit life stages using the 'erp_crm_life_stages' filter; however, it looks like the default life stages are hard-coded in the CRM Dashboard. 
 
-We replaced "Subscriber" with "Repeat Customer" using the plugin code above; however, the CRM Dashboard is displaying "Leads" instead of "Repeat Customer". Please see screenshot below. How can we show custom life stages in the CRM Dashboard? Thanks!
+We replaced "Subscriber" with "Repeat Customer" using the plugin code above; however, the CRM Dashboard is displaying "Leads" instead of "Repeat Customer". 
 
-![Custom Life Stage Dashboard Issue](https://www.dropbox.com/s/6y8wwl6p6reeqze/WP-ERP-CRM-Custom-Life-Stages.jpg) 
+We've confirmed that this is due to the following code snippet that is hard-coded in ... /erp/modules/crm/views/dashboard.php, lines 34-43:
+
+```php
+<?php
+    if ( $contact_key == 'customer' ) {
+        echo sprintf( _n( '%s Customer', '%s Customers', $contact_value['count'], 'erp' ), number_format_i18n( $contact_value['count'] ), 0 );
+    	} else if ( $contact_key == 'opportunity' ) {
+        	echo sprintf( _n( '%s Opportunity', '%s Opportunites', $contact_value['count'], 'erp' ), number_format_i18n( $contact_value['count'] ), 0 );
+    	} elseif( $contact_key == 'subscriber' ) {
+        	echo sprintf( _n( '%s Subscriber', '%s Subscribers', $contact_value['count'], 'erp' ), number_format_i18n( $contact_value['count'] ), 0 );
+    	} else {
+        	echo sprintf( _n( '%s Lead', '%s Leads', $contact_value['count'], 'erp' ), number_format_i18n( $contact_value['count'] ), 0 );
+    }
+?>
+```
+
+Is there a filter or recommended way to override the dashboard view to display the custom life stages vs the stages hard-coded in the CRM Dashboard? 
+
+Thanks!
