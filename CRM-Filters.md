@@ -36,4 +36,5 @@ add_filter( 'erp_crm_life_stages', 'customize_wperp_crm_life_stages' );
 
 We have confirmed that we can indeed edit life stages using the 'erp_crm_life_stages' filter; however, it looks like the default life stages are hard-coded in the CRM Dashboard. Please see screenshot below. How can we show custom life stages in the CRM Dashboard? Thanks!
 
+![](https://www.dropbox.com/s/6y8wwl6p6reeqze/WP-ERP-CRM-Custom-Life-Stages.jpg)
 ![Custom Life Stage Dashboard Issue](https://www.dropbox.com/s/6y8wwl6p6reeqze/WP-ERP-CRM-Custom-Life-Stages.jpg) 
