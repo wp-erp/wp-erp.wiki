@@ -34,7 +34,8 @@ add_filter( 'erp_crm_life_stages', 'customize_wperp_crm_life_stages' );
 
 ### [Problem with CRM Dashboard Display of Custom Life Stages](#dashboard-problem-with-custom-life-stage)
 
-We have confirmed that we can indeed edit life stages using the 'erp_crm_life_stages' filter; however, it looks like the default life stages are hard-coded in the CRM Dashboard. Please see screenshot below. How can we show custom life stages in the CRM Dashboard? Thanks!
+We have confirmed that we can indeed edit life stages using the 'erp_crm_life_stages' filter; however, it looks like the default life stages are hard-coded in the CRM Dashboard. 
 
-![](https://www.dropbox.com/s/6y8wwl6p6reeqze/WP-ERP-CRM-Custom-Life-Stages.jpg)
+We replaced "Subscriber" with "Repeat Customer" using the plugin code above; however, the CRM Dashboard is displaying "Leads" instead of "Repeat Customer". Please see screenshot below. How can we show custom life stages in the CRM Dashboard? Thanks!
+
 ![Custom Life Stage Dashboard Issue](https://www.dropbox.com/s/6y8wwl6p6reeqze/WP-ERP-CRM-Custom-Life-Stages.jpg) 
